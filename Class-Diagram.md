@@ -1,0 +1,1 @@
+![](https://github.com/433769/rms/blob/master/diagrams/class_diagram.svg)
